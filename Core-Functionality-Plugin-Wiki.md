@@ -1,6 +1,6 @@
 # Developer Notes
 
-My Core Functionality Plugin is included in all of my bespoke website builds and works in tandem with my <a href="https://github.com/mwhiteley16/genesis-base-child-theme" target="_blank">Genesis Base Child Theme</a>. The plugin handles all non-theme related modifications including custom post types, taxonomies, custom ACF blocks and other non-theme functions.
+My Core Functionality Plugin is included in all of my bespoke website builds and works in tandem with my <a href="https://github.com/mwhiteley16/Whiteley-Designs-Blueprint/tree/master/themes/genesis-base-child-theme" target="_blank">Genesis Base Child Theme</a>. The plugin handles all non-theme related modifications including custom post types, taxonomies, custom ACF blocks and other non-theme functions.
 
 ### File Organization
 
@@ -36,7 +36,6 @@ Includes any non-theme related functionality. Add `require_once` to `core-funtio
 
 * Add/modify "Theme Options" Page(s)
 * Modify what users can view "Custom Fields" in WordPress admin area
-* Create custom ACF color palette (when using ACF Color Picker)
 * Create custom ACF Radio Color Palette (https://whiteleydesigns.com/create-a-gutenberg-like-color-picker-with-advanced-custom-fields)
 
 ### Post Types
