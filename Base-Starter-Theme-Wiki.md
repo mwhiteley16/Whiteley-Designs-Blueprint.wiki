@@ -38,7 +38,7 @@ I use <a href="https://codekitapp.com/" target="_blank">CodeKit</a> to compile a
 
 **SCSS Structure**
 
-Below is the file organization for the `scss`. Be sure to output any custom ACF blocks styles to the proper `css-output` folder, which you will target when you register the custom block. See my <a href="https://github.com/mwhiteley16/core-functionality" target="_blank">Core Functionality Plugin</a> for information on custom block registration.
+Below is the file organization for the `scss`. Be sure to output any custom ACF blocks styles to the proper `css-output` folder, which you will target when you register the custom block. See my <a href="https://github.com/mwhiteley16/Whiteley-Designs-Blueprint/tree/master/plugins/core-functionality" target="_blank">Core Functionality Plugin</a> for information on custom block registration.
 
 <pre>
 | scss/partials/
@@ -53,12 +53,10 @@ Below is the file organization for the `scss`. Be sure to output any custom ACF 
 |-- blocks/
 |---- acf/     # acf block styles
 |     | _blocks-max-width.scss
-|     | _blocks-block-name.scss     # for blocks with a large stylesheet, this should be compiled to /css-output folder and targeting when creating acf block
+|     | _blocks-block-name.scss
 |---- core/     # modified core block styles
 |     | _blocks-core-buttons.scss
 |     | _blocks-core-columns.scss
-|     ...
-|---- css-output/     # CSS output files for custom ACF blocks with large stylesheets (see instructions below)
 |     | _blocks-block-name.css
 |     ...
 |
@@ -73,7 +71,7 @@ Below is the file organization for the `scss`. Be sure to output any custom ACF 
 |
 |-- layouts/     # layout styles
 |   | _blog.scss
-|   | _ flickity.scss
+|   | _flickity.scss
 |   ...
 |   
 |  | _admin.scss           # compiles all partials related to the WordPress admin area
@@ -85,6 +83,6 @@ Below is the file organization for the `scss`. Be sure to output any custom ACF 
 
 ### Advanced Custom Fields
 
-<a href="https://www.advancedcustomfields.com/pro/" target="_blank">Advanced Custom Fields PRO</a> is heavily integrated into the build process and the associated core functionality plugin. ACF is used to create custom blocks, options pages, and custom metaboxes. The "Custom Fields" area is disabled via the `wd_acf_show_admin` filter in `/lib/functionality/acf.php` in the <a href="https://github.com/mwhiteley16/core-functionality" target="_blank">Core Functionality Plugin</a> ensuring limited access to editing fields. You can show the "Custom Fields" UI by adding appropriate user email addresses to the `$approved_users` array in the file noted above.
+<a href="https://www.advancedcustomfields.com/pro/" target="_blank">Advanced Custom Fields PRO</a> is heavily integrated into the build process and the associated core functionality plugin. ACF is used to create custom blocks, options pages, and custom metaboxes. The "Custom Fields" area is disabled via the `wd_acf_show_admin` filter in `/lib/functionality/acf.php` in the <a href="https://github.com/mwhiteley16/Whiteley-Designs-Blueprint/tree/master/plugins/core-functionality" target="_blank">Core Functionality Plugin</a> ensuring limited access to editing fields. You can show the "Custom Fields" UI by adding appropriate user email addresses to the `$approved_users` array in the file noted above.
 
 Additionally, <a href="https://www.advancedcustomfields.com/resources/local-json/" target="_blank">Local JSON</a> has been moved into the functionality plugin so all field groups are automatically saved and stored in the `/acf-json` folder in the Core Functionality Plugin.
