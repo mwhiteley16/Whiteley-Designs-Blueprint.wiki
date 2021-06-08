@@ -24,16 +24,24 @@ I use <a href="https://codekitapp.com/" target="_blank">CodeKit</a> to compile a
 |    |- editor-min.js _____________________ # JS for customizing the block editor
 |    |- main-js-min.js ____________________ # Contcatenated and Minified Primary JS File
 |  |- scss/ _______________________________ # See below for details
+|- blocks/
+|  |- js _________________________________# JS files for custom ACF blocks
+|    ...
+|  |- templates __________________________# Template files for custom ACF blocks
+|    ...
+|  |- block-patterns.php _________________# Register custom block patterns
+|  |- blocks-acf.php _____________________# Register ACF blocks
 |- inc/
-|    |- genesis.php ________________________# Genesis Functions
-|    |- gravityforms.php ___________________# Gravity Forms Functions
-|    |- gutenberg.php ______________________# Gutenberg Functions
-|    |- wordpress.php ______________________# WordPress Functions
+|  |- acf.php ____________________________# ACF Functions
+|  |- genesis.php ________________________# Genesis Functions
+|  |- gravityforms.php ___________________# Gravity Forms Functions
+|  |- gutenberg.php ______________________# Gutenberg Functions
+|  |- wordpress.php ______________________# WordPress Functions
 |- sections/
-|    |- footer.php ________________________ # Footer
-|    |- header.php ________________________ # Header
-|    |- loop-item.php _____________________ # Main Blog Loop Item
-|    |- search-loop-item.php ______________ # Search Results Loop Item
+|  |- footer.php ________________________ # Footer
+|  |- header.php ________________________ # Header
+|  |- loop-item.php _____________________ # Main Blog Loop Item
+|  |- search-loop-item.php ______________ # Search Results Loop Item
 </pre>
 
 **SCSS Structure**
